@@ -1,2 +1,2 @@
 # GestionBiblioteca2024-04
-Gestión Biblioteca para la matería "Estructura de datos" para el instructor Wilson Joven. Abril 2024 
+Gestión de biblioteca en Java para la materia Estructura de Datos (Ibero, abril 2024).
